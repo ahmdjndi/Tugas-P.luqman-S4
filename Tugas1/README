@@ -1,0 +1,32 @@
+# Deteksi IP dari URL - Java
+
+## Deskripsi
+Program Java sederhana untuk:
+- Mendeteksi IP Address dari URL/domain
+- Menentukan kelas IP (A, B, C, D, E)
+- Mengonversi IP ke bentuk biner
+
+# Cara Menjalankan
+
+1. Compile:
+
+javac DeteksiIP.java
+
+2. Jalankan:
+
+java DeteksiIP
+
+
+3. Masukkan URL (contoh: google.com)
+
+## Contoh Output
+
+=== HASIL DETEKSI ===
+IP Address      : 142.250.4.100
+Kelas IP        : Kelas B
+Bentuk Biner IP : 10001110.11111010.00000100.01100100
+
+
+## Catatan
+- Menggunakan `InetAddress` untuk mengambil IP.
+- Hanya mendukung IPv4.
